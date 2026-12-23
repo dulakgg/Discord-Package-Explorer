@@ -1,1 +1,1 @@
-# Discord Data Explorer
+# Discord Package Explorer
